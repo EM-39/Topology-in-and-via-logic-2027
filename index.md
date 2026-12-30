@@ -10,7 +10,7 @@ Welcome! Edit `index.md` to update this page.
 
 A plain Markdown file rendered by GitHub Pages using a minimal Jekyll layout and [Pico CSS](https://picocss.com/) — no build tools required, with automatic light/dark mode.
 
-## Links & Downloads
+## Lecture notes and videorecordings
 
 Put static files (PDFs, slides, handouts) in a `files/` folder and link them with relative paths:
 
