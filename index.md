@@ -13,6 +13,6 @@ A plain Markdown file rendered by GitHub Pages using a minimal Jekyll layout and
 ## Lecture notes and videorecordings
 
 Put static files (PDFs, slides, handouts) in a `files/` folder and link them with relative paths:
-
+[Lecture notes](materials/Topology%20project%20-%20lecture%20notes.pdf)
 - `[Download handout (PDF)](files/handout.pdf)`
 - `<a href="files/handout.pdf" download>Force-download handout</a>`
